@@ -4,7 +4,7 @@ CREATE TABLE Candidates (
     candidate_id INT PRIMARY KEY AUTO_INCREMENT,
     name VARCHAR(40),
     email VARCHAR(30),
-    phone VARCHAR(10) unique,
+    phone int unique,
     qualification VARCHAR(100),
     experience_years INT,
     preferred_role VARCHAR(50),
@@ -18,7 +18,7 @@ CREATE TABLE Clients (
     industry VARCHAR(30),
     contact_person VARCHAR(100),
     contact_email VARCHAR(30),
-    phone VARCHAR(10) unique not null,
+    phone int unique not null,
     location VARCHAR(100)
 );
 CREATE TABLE Job_Openings (
